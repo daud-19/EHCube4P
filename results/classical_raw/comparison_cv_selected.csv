@@ -1,0 +1,5 @@
+task,model,cv_MSE,Baseline_R2,Baseline_RMSE,Baseline_MAE,MSE,params,n_train,n_test,configuration
+4-EE,HistGradientBoostingRegressor,69.921704147637,0.47894908441857675,9.095242859225351,6.62828429597554,82.72344266828974,"{""learning_rate"": 0.05, ""max_iter"": 100, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 20}",287,132,binary9 / HistGradientBoostingRegressor
+5-EA,XGBRegressor,222.05086668900555,0.37171508970512523,16.107238137187178,12.461837790518096,259.4431204080571,"{""learning_rate"": 0.05, ""max_depth"": 2, ""reg_lambda"": 1.0}",287,132,binary9 / XGBRegressor
+PSD,XGBRegressor,145.17820071032938,0.3317597096693444,13.475803493234665,9.87101865421642,181.59727978827559,"{""learning_rate"": 0.1, ""max_depth"": 2, ""reg_lambda"": 10.0}",287,132,binary9 / XGBRegressor
+MP,XGBRegressor,47.91048295491336,0.16969608241051926,5.962606269206639,4.476530792351925,35.55267352158232,"{""learning_rate"": 0.1, ""max_depth"": 2, ""reg_lambda"": 10.0}",287,132,binary9 / XGBRegressor

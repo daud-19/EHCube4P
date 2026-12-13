@@ -1,0 +1,12 @@
+{
+  "protocol": "A: global wavelet surrogate reconstruction",
+  "seed": 42,
+  "cv_folds": 5,
+  "train_file": "train_data.xlsx",
+  "test_file": "test_data.xlsx",
+  "python": "3.11.16",
+  "sklearn": "1.9.1",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "xgboost": "3.2.0"
+}

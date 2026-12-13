@@ -1,0 +1,31 @@
+{
+  "protocol": "Raw predictive CV, legacy fixed split, test previously explored",
+  "cv_seed": 42,
+  "cv_initialization": 42,
+  "final_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "lr_grid": [
+    0.001,
+    0.005,
+    0.01
+  ],
+  "weight_decay_grid": [
+    0.0005,
+    0.005,
+    0.05
+  ],
+  "epochs": 501,
+  "device": "cpu",
+  "train_sha256": "103d20e5d6649dcfed15beeab60fc2e3ca3891aa1e20ba7bb1b091abeb010795",
+  "test_sha256": "778dd1a3a512d643cd0199ab92a61a54812b5d3242b18db4e3a75059413dc307",
+  "python": "3.11.16",
+  "torch": "2.15.0+cpu",
+  "torch_geometric": "2.8.1",
+  "sklearn": "1.9.1",
+  "networkx": "3.6.1"
+}
